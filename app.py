@@ -50,7 +50,7 @@ def retorno():
         preco = modelo.predict(carro)[0]
         return jsonify({
             
-            "preço": (preco)
+            "preço": round(float(preco),2)
             
             
         })

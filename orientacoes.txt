@@ -28,3 +28,8 @@
         - Sklearn - Treinar o modelo
         - Thunderclient - Frontend para testar APIs
             - Testa localmente a API
+        - Postman - testar APIs
+
+- Frontend
+        - Lovable - Criação do frontend
+        - Cowboy IA - Intligencia para criação de prompt "abrir sempre na guia anonima"

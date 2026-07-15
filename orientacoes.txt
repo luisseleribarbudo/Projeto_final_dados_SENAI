@@ -1,0 +1,30 @@
+## INICIO DO PROJETO
+
+- ARQUITETURA DO BACKEND (LEVANTAMENTO DE REQUISITOS)
+
+    - Linguagem
+    - Framework (conjunto de várias ferramentas)
+        - Flask
+        - Django
+        - FastAPI
+
+    -ETAPAS:
+        - Criar FastAPI
+        - Rodar testes
+        - Deploy:
+            Nuvem: render.com (hospedagem)
+            
+
+        CRUD:
+           -Get
+           -Post
+           -Put
+           -Delete
+
+    BIBLIOTECAS UTILIZADAS:
+        - Pandas - Manipulação dos dados
+        - Flask - Rotas e metodos
+        - Cors - Permite requisições externas
+        - Sklearn - Treinar o modelo
+        - Thunderclient - Frontend para testar APIs
+            - Testa localmente a API

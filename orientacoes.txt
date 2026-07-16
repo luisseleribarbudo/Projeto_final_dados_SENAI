@@ -32,4 +32,13 @@
 
 - Frontend
         - Lovable - Criação do frontend
-        - Cowboy IA - Intligencia para criação de prompt "abrir sempre na guia anonima"
+        - Cowboy IA - Inteligencia para criação de prompt "abrir sempre na guia anonima"
+
+- Banco de dados
+        - PostgrissPostgreSQL
+        - Supabase
+
+
+**.env - 'arquivos secretos', sempre colocar no gitignore
+
+**python dotenv - utilizado para ler arquivos na pasta .env
